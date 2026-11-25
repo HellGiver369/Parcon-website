@@ -466,3 +466,170 @@ footer {
         font-size: 21px;
     }
 }
+
+.inventory {
+    background-color: #FFFFFF;
+}
+
+.inventory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.vehicle-card {
+    background-color: #15181D;
+    border-bottom: 3px solid #9A7B4F;
+    transition: transform 0.3s ease;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-6px);
+}
+
+.vehicle-info {
+    padding: 30px;
+    color: #FFFFFF;
+}
+
+.vehicle-category {
+    color: #9A7B4F;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.vehicle-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.vehicle-info p:not(.vehicle-category) {
+    color: #CCCCCC;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.vehicle-info a {
+    display: inline-block;
+    color: #9A7B4F;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    border-bottom: 1px solid #9A7B4F;
+    padding-bottom: 5px;
+}
+
+.vehicle-info a:hover {
+    color: #FFFFFF;
+}
+
+
+.brands {
+    background-color: #F2F2F2;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.brand-item {
+    background-color: #FFFFFF;
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 3px solid #9A7B4F;
+    transition: transform 0.3s ease;
+}
+
+.brand-item:hover {
+    transform: translateY(-5px);
+}
+
+.brand-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #15181D;
+    margin-bottom: 8px;
+}
+
+.brand-item p {
+    color: #777777;
+    font-size: 12px;
+}
+
+
+.services {
+    background-color: #FFFFFF;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: #F2F2F2;
+    padding: 35px;
+    border-left: 4px solid #9A7B4F;
+    transition: background-color 0.3s ease;
+}
+
+.service-card:hover {
+    background-color: #E8E8E8;
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #15181D;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #555555;
+    font-size: 14px;
+}
+
+
+@media (max-width: 1000px) {
+    .inventory-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 700px) {
+    .inventory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .brand-item {
+        padding: 25px 12px;
+    }
+
+    .brand-item h3 {
+        font-size: 17px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 28px;
+    }
+}
