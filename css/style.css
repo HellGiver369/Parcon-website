@@ -149,12 +149,6 @@ header {
     transition: all 0.3s ease;
 }
 
-.btn:hover {
-    background-color: transparent;
-    color: #9A7B4F;
-}
-
-
 .section-heading {
     width: 100%;
     max-width: 800px;
@@ -475,17 +469,18 @@ footer {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
+    align-items: start;
 }
 
 .vehicle-card {
+    width: 100%;
     background-color: #15181D;
     border-bottom: 3px solid #9A7B4F;
+    display: flex;
+    flex-direction: column;
     transition: transform 0.3s ease;
 }
 
-.vehicle-card:hover {
-    transform: translateY(-6px);
-}
 
 .vehicle-info {
     padding: 30px;
@@ -510,6 +505,24 @@ footer {
     color: #CCCCCC;
     font-size: 13px;
     margin-bottom: 25px;
+}
+
+.vehicle-image {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vehicle-image img {
+    display: block;
+    width: 70%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #9A7B4F;
+    margin-bottom: 20px;
+    margin-top: 20px;
 }
 
 .vehicle-info a {
@@ -541,11 +554,63 @@ footer {
     background-color: #FFFFFF;
     padding: 35px 20px;
     text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.brand-itemleftup {
+    background-color: #FFFFFF;
+    padding: 35px 20px;
+    text-align: center;
+    border-left: 3px solid #9A7B4F;
+    border-top: 3px solid #9A7B4F;
+    transition: transform 0.3s ease;
+}
+
+.brand-itemleftdown {
+    background-color: #FFFFFF;
+    padding: 35px 20px;
+    text-align: center;
+    border-left: 3px solid #9A7B4F;
     border-bottom: 3px solid #9A7B4F;
     transition: transform 0.3s ease;
 }
 
+.brand-itemrightup {
+    background-color: #FFFFFF;
+    padding: 35px 20px;
+    text-align: center;
+    border-right: 3px solid #9A7B4F;
+    border-top: 3px solid #9A7B4F;
+    transition: transform 0.3s ease;
+}
+
+.brand-itemrightdown {
+    background-color: #FFFFFF;
+    padding: 35px 20px;
+    text-align: center;
+    border-right: 3px solid #9A7B4F;
+    border-bottom: 3px solid #9A7B4F;
+    transition: transform 0.3s ease;
+}
+
+
 .brand-item:hover {
+    transform: translateY(-5px);
+}
+
+.brand-itemrightup:hover {
+    transform: translateY(-5px);
+}
+
+.brand-itemleftup:hover {
+    transform: translateY(-5px);
+}
+
+.brand-itemrightdown:hover {
+    transform: translateY(-5px);
+}
+
+.brand-itemleftdown:hover {
     transform: translateY(-5px);
 }
 
@@ -579,10 +644,6 @@ footer {
     transition: background-color 0.3s ease;
 }
 
-.service-card:hover {
-    background-color: #E8E8E8;
-}
-
 .service-card h3 {
     font-family: 'Playfair Display', serif;
     font-size: 23px;
@@ -600,36 +661,11 @@ footer {
     .inventory-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
-    .brands-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
 
 @media (max-width: 700px) {
     .inventory-grid {
         grid-template-columns: 1fr;
-    }
-
-    .brands-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-    }
-
-    .brand-item {
-        padding: 25px 12px;
-    }
-
-    .brand-item h3 {
-        font-size: 17px;
-    }
-
-    .services-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .service-card {
-        padding: 28px;
     }
 }
